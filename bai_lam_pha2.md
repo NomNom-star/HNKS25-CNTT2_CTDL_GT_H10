@@ -3,9 +3,9 @@
 - **Mã đề:** 10
 - **Họ tên:**
 - **Lớp:**
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link repository:** https://github.com/NomNom-star/HNKS25-CNTT2_CTDL_GT_H10
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** GPT
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://chatgpt.com/c/6b239181-b77c-83ec-a702-6f5c6ed52b9d
 
 ## 4.6. Máy rời hàng chờ
 

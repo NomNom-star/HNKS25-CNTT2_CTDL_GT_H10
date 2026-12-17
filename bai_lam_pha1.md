@@ -3,7 +3,7 @@
 - **Mã đề:** 10
 - **Họ tên:** Bùi Phương Nam
 - **Lớp:** KS25-CNTT2
-- **Link repository:** 
+- **Link repository:**  https://github.com/NomNom-star/HNKS25-CNTT2_CTDL_GT_H10
 - **Hệ điều hành (Windows/macOS):**
 - **Phiên bản Python (gõ `python --version`):**
 
